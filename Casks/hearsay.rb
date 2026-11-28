@@ -1,6 +1,6 @@
 cask "hearsay" do
-  version "1.0.29"
-  sha256 "244b4a6e5bb66bf6478e25d12725fbafe241cd942c13f53c3d2ec73ec90ae377"
+  version "1.0.30"
+  sha256 "8042e5f4bd87e513f97ebc9e98907b5cdb26246032c0040ce1743a232ab1924d"
 
   url "https://github.com/swairshah/hearsay/releases/download/v#{version}/Hearsay-#{version}.dmg"
   name "Hearsay"
