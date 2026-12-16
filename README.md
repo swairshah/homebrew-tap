@@ -8,6 +8,27 @@ Custom Homebrew formulas and casks.
 brew tap swairshah/tap
 ```
 
+## Saurus
+
+Install the desktop app on Apple Silicon or Intel Macs running macOS 15 or later. It includes its own server.
+
+```bash
+brew install --cask swairshah/tap/saurus
+open -a Saurus
+```
+
+Install the CLI and standalone server on macOS or Linux (arm64 and x86-64). The app and CLI can share the same server.
+
+```bash
+brew install swairshah/tap/saurus-server
+saurus version
+saurus ls
+```
+
+If Homebrew asks for trust, run `brew trust --cask swairshah/tap/saurus` for the app or `brew trust --formula swairshah/tap/saurus-server` for the server, then retry the install.
+
+For a login service, run `brew services start swairshah/tap/saurus-server` before starting the app or any sessions. See the [Saurus documentation](https://github.com/swairshah/Saurus#run) for setup and updates.
+
 ## Formulas
 
 ### Agent (contextagent)
