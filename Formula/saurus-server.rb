@@ -1,12 +1,12 @@
 class SaurusServer < Formula
   desc "Persistent terminal server and command-line client for Saurus"
   homepage "https://github.com/swairshah/Saurus"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     url "https://github.com/swairshah/Saurus/releases/download/v#{version}/SaurusServer-#{version}-macos.zip",
         using: :nounzip
-    sha256 "3158d21c8bb885abe2e93c45f52815c46a3eda7c15ac44cbb665843454392343"
+    sha256 "7b8b0076d02e8177dba951403443e827772f32eafdb31cec6b321f152fd9169b"
 
     depends_on macos: :sequoia
   end
@@ -14,11 +14,11 @@ class SaurusServer < Formula
   on_linux do
     on_arm do
       url "https://github.com/swairshah/Saurus/releases/download/v#{version}/SaurusServer-#{version}-linux-arm64.tar.gz"
-      sha256 "294e18d44b35e7b962deac0c9033a53dea5efb9a85f77418124a296743504856"
+      sha256 "b27c9db0c80755aa4572591fc5e60026f66076a59621a3244afb049260f3e96c"
     end
     on_intel do
       url "https://github.com/swairshah/Saurus/releases/download/v#{version}/SaurusServer-#{version}-linux-amd64.tar.gz"
-      sha256 "a14f43e4e91432bc8772657cd51fd4e3338cc49132b0d210465a1de6a5832564"
+      sha256 "c6e41f8948c7761e884ae5519b4ebae80e7498dfa5027315faf66049082b9ff9"
     end
   end
 
