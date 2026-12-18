@@ -1,6 +1,6 @@
 cask "saurus" do
-  version "0.4.0"
-  sha256 "2db2f3be92282b17dbb837bc8d002095061261d5e3d151b76edc5e18ed4f011c"
+  version "0.5.0"
+  sha256 "0b066aa2e497979a6158c9bb659726d671a3dfcf31e2436564f92d3dedbb05ea"
 
   url "https://github.com/swairshah/Saurus/releases/download/v#{version}/Saurus-#{version}-macos.zip"
   name "Saurus"
